@@ -5,7 +5,7 @@ let numerosJugados = [];
 
 function asignarTextoElemento(elemento, texto) {
     let elementoHTML = document.querySelector(elemento);
-    elementoHTML.innerHTML = texto;
+    elementoHTML.textContent = texto;
 }
 
 function generarNumeroSecreto() { 
